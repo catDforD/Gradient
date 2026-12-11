@@ -13,7 +13,7 @@ argument-hint: <文件路径> [<文件路径> ...]
 
 ```text
 /BuildKnowledgeNodes 30-Resources/Tech/PTC.md
-/BuildKnowledgeNodes 30-Resources/Tech/PTC.md 20-Areas/实习与求职/面试题与经验/小红书-Agent开发实习生-一面面经.md
+/BuildKnowledgeNodes 30-Resources/Tech/PTC.md 20-Areas/职业发展/面试题与经验/小红书-Agent开发实习生-一面面经.md
 /BuildKnowledgeNodes "30-Resources/AI/Agent/长时运行 Agent 的有效 Harness.md"; "30-Resources/Tech/PTC.md"
 ```
 

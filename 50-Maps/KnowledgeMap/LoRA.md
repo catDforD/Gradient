@@ -13,7 +13,7 @@ sources:
   - "https://arxiv.org/abs/2305.14314"
   - "https://huggingface.co/docs/trl/dpo_trainer"
   - "https://huggingface.co/docs/trl/grpo_trainer"
-  - "[[20-Areas/实习与求职/面试题与经验/AI-Agent与大模型岗位面经汇总-01至05-07-08#面经 07]]"
+  - "[[20-Areas/职业发展/面试题与经验/AI-Agent与大模型岗位面经汇总-01至05-07-08#面经 07]]"
 relations:
   broader_than: []
   instantiates: []

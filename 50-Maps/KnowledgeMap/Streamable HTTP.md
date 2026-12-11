@@ -5,7 +5,7 @@ domain: agent
 aliases: []
 sources:
   - "https://modelcontextprotocol.io/specification/2025-11-25/basic/transports"
-  - "[[20-Areas/实习与求职/面试题与经验/小红书-Agent服务端开发实习-一面面经#项目与 Agent 服务端]]"
+  - "[[20-Areas/职业发展/面试题与经验/小红书-Agent服务端开发实习-一面面经#项目与 Agent 服务端]]"
 relations:
   broader_than: []
   instantiates: []
@@ -27,5 +27,5 @@ status: active
 - 对 JSON-RPC 请求，服务器可以返回 `application/json` 的单个 JSON 对象，也可以返回 `text/event-stream` 以启动 SSE 流；因此 SSE 是 Streamable HTTP 可选的响应流机制，不等同于 Streamable HTTP 本身。
 - 该传输方式面向 MCP 的客户端—服务器通信，并支持服务器向客户端发送流式消息、通知或请求。
 - 来源：[MCP Specification · Transports · Streamable HTTP](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)（访问：2026-09-24）。
-- 面经中的对应考察题：[[20-Areas/实习与求职/面试题与经验/小红书-Agent服务端开发实习-一面面经#项目与 Agent 服务端]]。
+- 面经中的对应考察题：[[20-Areas/职业发展/面试题与经验/小红书-Agent服务端开发实习-一面面经#项目与 Agent 服务端]]。
 

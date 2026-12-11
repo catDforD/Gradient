@@ -6,7 +6,7 @@
   "cloudApiBaseUrl": "http://47.253.178.119:8317/v1",
   "cloudApiKey": "bdb0fe7eeb47899b116f8b178086a61e",
   "cloudApiModel": "grok-4.5",
-  "autoTranslateSelection": true,
+  "autoTranslateSelection": false,
   "enablePopup": true,
   "restrictSourceLanguages": true,
   "sourceLanguage": "auto",

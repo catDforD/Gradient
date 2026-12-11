@@ -15,9 +15,9 @@ sources:
   - "https://docs.langchain.com/oss/python/langgraph/use-subgraphs"
   - "https://docs.langchain.com/oss/python/langgraph/fault-tolerance"
   - "https://github.com/langchain-ai/langgraph"
-  - "[[20-Areas/实习与求职/面试题与经验/小红书-Agent开发实习生-一面面经-AIGC小白入门记#3. LangGraph 中三个子图如何传递数据]]"
-  - "[[20-Areas/实习与求职/面试题与经验/小红书Agent开发实习生一面-百度Agent面经-杰尼龟#Agent 工作流与 LangGraph]]"
-  - "[[20-Areas/实习与求职/面试题与经验/AI-Agent开发岗位面经汇总-2026年4月-01至07#Agent 状态与工具工程]]"
+  - "[[20-Areas/职业发展/面试题与经验/小红书-Agent开发实习生-一面面经-AIGC小白入门记#3. LangGraph 中三个子图如何传递数据]]"
+  - "[[20-Areas/职业发展/面试题与经验/小红书Agent开发实习生一面-百度Agent面经-杰尼龟#Agent 工作流与 LangGraph]]"
+  - "[[20-Areas/职业发展/面试题与经验/AI-Agent开发岗位面经汇总-2026年4月-01至07#Agent 状态与工具工程]]"
 relations:
   broader_than: []
   instantiates: []

@@ -13,7 +13,7 @@ sources:
   - "https://huggingface.co/docs/trl/main/en/grpo_trainer"
   - "https://arxiv.org/html/2501.12948v1"
   - "https://github.com/deepseek-ai/DeepSeek-Math"
-  - "[[20-Areas/实习与求职/面试题与经验/AI-Agent开发岗位面经汇总-2026年4月-01至07#面经 01｜AI 应用开发工程师｜2026-04-28]]"
+  - "[[20-Areas/职业发展/面试题与经验/AI-Agent开发岗位面经汇总-2026年4月-01至07#面经 01｜AI 应用开发工程师｜2026-04-28]]"
 relations:
   broader_than:
     - "[[PPO]]"
@@ -38,5 +38,5 @@ status: active
 - 实现差异提示：TRL 版本额外含对参考策略的 KL 惩罚项，且其归一化方式与原文存在细微差别，照搬论文公式时需注意。
 - 关系说明：`broader_than: [[PPO]]` 依据论文原文自述 *a variant of Proximal Policy Optimization (PPO)*，GRPO 是更具体的主题。不再写 `broader_than: [[强化学习]]`——经 PPO 传递可达，本体禁止手写传递闭包。
 - 未核验、不写入事实的内容：DeepSeek-V3 使用 GRPO（本次仅核验 DeepSeekMath 与 R1）。
-- 面经中的对应考察：见 [[20-Areas/实习与求职/面试题与经验/AI-Agent开发岗位面经汇总-2026年4月-01至07#面经 01｜AI 应用开发工程师｜2026-04-28]]。
+- 面经中的对应考察：见 [[20-Areas/职业发展/面试题与经验/AI-Agent开发岗位面经汇总-2026年4月-01至07#面经 01｜AI 应用开发工程师｜2026-04-28]]。
 - 来源：[arXiv 2402.03300 (DeepSeekMath)](https://arxiv.org/abs/2402.03300)、[全文 v3](https://arxiv.org/html/2402.03300v3)、[TRL · GRPO Trainer](https://huggingface.co/docs/trl/main/en/grpo_trainer)、[DeepSeek-R1](https://arxiv.org/html/2501.12948v1)（访问：2026-09-25）。

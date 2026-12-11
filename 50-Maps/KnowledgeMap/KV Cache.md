@@ -14,7 +14,7 @@ sources:
   - "https://blog.vllm.ai/2023-06-20/vllm.html"
   - "https://docs.vllm.ai/en/latest/design/prefix_caching.html"
   - "https://arxiv.org/abs/2311.03285"
-  - "[[20-Areas/实习与求职/面试题与经验/AI-Agent与大模型岗位面经汇总-01至05-07-08#实习与项目]]"
+  - "[[20-Areas/职业发展/面试题与经验/AI-Agent与大模型岗位面经汇总-01至05-07-08#实习与项目]]"
 relations:
   broader_than: []
   instantiates: []

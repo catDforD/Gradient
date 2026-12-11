@@ -10,7 +10,7 @@ sources:
   - "[[30-Resources/AI/Agent/长时运行 Agent 的有效 Harness#The long-running agent problem]]"
   - "[[30-Resources/AI/Agent/托管 Agent 的扩展与脑手解耦#Don’t adopt a pet]]"
   - "[[30-Resources/AI/Agent/编排器税：保护工作记忆的多 Agent 实践#Acknowledgments]]"
-  - "[[20-Areas/实习与求职/面试题与经验/AI-Agent与大模型岗位面经汇总-01至05-07-08#项目与 Agent 工程]]"
+  - "[[20-Areas/职业发展/面试题与经验/AI-Agent与大模型岗位面经汇总-01至05-07-08#项目与 Agent 工程]]"
 relations:
   broader_than: []
   instantiates: []
