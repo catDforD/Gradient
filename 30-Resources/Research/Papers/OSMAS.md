@@ -10,7 +10,7 @@ tags:
 
 # OSMAS
 
-相关：[[AI 与 Coding]] · [[PTC]]
+相关：[[AI 与 Coding]] · [[30-Resources/Tech/PTC]]
 
 论文：[[Design Once, Adapt Efficiently - OSMAS.pdf|Design Once, Adapt Efficiently: Multi-Agent System Generation via Optimized Pools]]
 

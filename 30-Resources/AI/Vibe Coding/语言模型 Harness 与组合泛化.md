@@ -20,7 +20,7 @@ tags:
 <!-- codex-learning-note:start id="title-navigation" -->
 > [!note] 中文题名与关联
 > 中文题名：**语言模型 Harness 与组合泛化**  
-> 相关：[[AI 与 Coding]] · [[PTC]]
+> 相关：[[AI 与 Coding]] · [[30-Resources/Tech/PTC]]
 <!-- codex-learning-note:end -->
 
 Harnesses can lead to compositional generalization: we observe a property in training RLMs, in which similarly structured tasks are viewed as isomorphic and all individual LM calls in the harness become in-distribution.
@@ -219,7 +219,7 @@ Figure 5. We compare how context offloading and programmatic sub-agent calling, 
 
 <!-- codex-learning-note:start id="figure-5" -->
 > [!note] 中文学习笔记
-> 图中两项机制缺一不可：**context offloading** 避免把完整任务内容作为主提示前缀；**programmatic sub-agent calling** 则避免工具和子代理结果自动回灌主上下文。二者共同让领域数据停留在变量和子调用中，而根模型主要处理可复用的控制策略。这与 [[PTC]] 中“中间结果留在程序运行时”的思想直接相关。
+> 图中两项机制缺一不可：**context offloading** 避免把完整任务内容作为主提示前缀；**programmatic sub-agent calling** 则避免工具和子代理结果自动回灌主上下文。二者共同让领域数据停留在变量和子调用中，而根模型主要处理可复用的控制策略。这与 [[30-Resources/Tech/PTC]] 中“中间结果留在程序运行时”的思想直接相关。
 <!-- codex-learning-note:end -->
 
 The Recursive Language Model (RLM) harness is designed around abstracting tasks by their decomposition and deferring input-specific information to sub-calls. In this sense, RLMs view similarly decomposed problems as isomorphic
